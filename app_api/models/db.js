@@ -1,6 +1,6 @@
 var mongoose=require("mongoose");
 require('dotenv').config();
-var dbURI="mongodb://localhost/mekanbul";
+var dbURI = "mongodb+srv://gfbaris:gfbaris123@cluster0.end118b.mongodb.net/mekan32?appName=Cluster0";
 
 if (process.env.MONGODB_URI) {
     dbURI = process.env.MONGODB_URI;
